@@ -8,4 +8,4 @@ Expected outcome of the localizer data
 
 ![image](https://drive.google.com/file/d/1HCPhD9O_01ETkeUBC5wNxJih-eiDcUn2/view?usp=sharing)
 
-![image](http://worldartsme.com/two-eyes-clipart.html#gal_post_69008_two-eyes-clipart-1.jpg)
+![image](https://www.publicdomainpictures.net/download-picture.php?id=70677&check=7596e0e82e58a6259e669e3fbc8aa3d4)
