@@ -1,7 +1,11 @@
 Welcome to the Cognition & Brain Dynamic MEG_Pipeline wiki!
 
+
 This provides a simple pipeline for analyzing MEG data 
 [blah]
+
+
+Sampling, Nyquist, Aliasing: https://youtu.be/Fy9dJgGCWZI
 
 Expected outcome of the localizer data
 
