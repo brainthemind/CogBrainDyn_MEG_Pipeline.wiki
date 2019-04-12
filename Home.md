@@ -16,4 +16,5 @@ trigger 37 = 95% coherence down; trigger 39 = 95% coherence up
 Expected outcome of the localizer data
 ![image](images/LocalizerData.png)
 
-![image](https://www.publicdomainpictures.net/download-picture.php?id=70677&check=7596e0e82e58a6259e669e3fbc8aa3d4)
+Misc info:
+Sampling, Nyquist, Aliasing: https://youtu.be/Fy9dJgGCWZI
